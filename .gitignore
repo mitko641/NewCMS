@@ -1,0 +1,8 @@
+node_modules
+.next
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+coverage
+20260327_BR_Afrekening-einde-huur_Landbouwerstraat-19_Vasileva_pages_7_11_13.pdf

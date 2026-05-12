@@ -1,0 +1,365 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.navLink {
+  color: #555;
+  text-decoration: none;
+}
+
+.navLinkActive {
+  font-weight: 700;
+  color: #16213e;
+  border-bottom: 2px solid #16213e;
+  padding-bottom: 2px;
+}
+
+.formSection {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.formSection h2 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #16213e;
+}
+
+.formRow {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+  min-width: 140px;
+}
+
+.formGroupNarrow {
+  max-width: 160px;
+}
+
+.formLabel {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.formInput {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: border-color 0.15s ease;
+}
+
+.formInput:focus {
+  outline: none;
+  border-color: #16213e;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.btnPrimary {
+  background: #16213e;
+  color: #fff;
+}
+
+.btnPrimary:hover {
+  background: #1a2a4a;
+}
+
+.btnDanger {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.btnDanger:hover {
+  background: #c0392b;
+}
+
+.btnOutline {
+  background: transparent;
+  border: 1px solid #16213e;
+  color: #16213e;
+}
+
+.btnOutline:hover {
+  background: #16213e;
+  color: #fff;
+}
+
+.btnSm {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.8rem;
+}
+
+.yearSelector {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.yearSelector button {
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.yearValue {
+  font-size: 1.2rem;
+  font-weight: 700;
+  min-width: 4rem;
+  text-align: center;
+}
+
+.yearTotals {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.statusPill {
+  background: #16213e;
+  color: #fff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+}
+
+.quartersContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.quarterCard {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.quarterHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  background: #16213e;
+  color: #fff;
+}
+
+.quarterHeader h3 {
+  font-size: 1.05rem;
+}
+
+.quarterStats {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.85rem;
+  align-items: center;
+}
+
+.quarterBody {
+  padding: 0;
+}
+
+.quarterEmpty {
+  padding: 1.5rem;
+  text-align: center;
+  color: #999;
+  font-style: italic;
+}
+
+.tripRow {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.tripRow:last-child {
+  border-bottom: none;
+}
+
+.tripSummary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 1rem;
+  cursor: pointer;
+  transition: background 0.1s ease;
+}
+
+.tripSummary:hover {
+  background: #f8f9fa;
+}
+
+.tripInfo {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.tripDate {
+  font-weight: 600;
+  min-width: 85px;
+  font-size: 0.9rem;
+}
+
+.tripDest {
+  font-size: 0.9rem;
+}
+
+.tripProject {
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.tripPurpose {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.tripActions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ticketCount {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+}
+
+.ticketCountComplete {
+  background: #d4edda;
+  color: #155724;
+}
+
+.ticketCountIncomplete {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.tripExpand {
+  font-size: 0.7rem;
+  color: #999;
+  margin-left: 0.5rem;
+}
+
+.tripTickets {
+  display: none;
+  padding: 0.5rem 1rem 1rem;
+  background: #fafafa;
+  border-top: 1px solid #eee;
+}
+
+.tripTicketsOpen {
+  display: block;
+}
+
+.ticketSection {
+  margin-bottom: 0.75rem;
+}
+
+.ticketSection:last-child {
+  margin-bottom: 0;
+}
+
+.ticketSectionTitle {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #555;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ticketFile {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0;
+}
+
+.ticketFileLink {
+  color: #16213e;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.uploadLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+  position: relative;
+}
+
+.hiddenFileInput {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.emptyText {
+  color: #ccc;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  .formRow {
+    flex-direction: column;
+  }
+  .formGroup {
+    min-width: 100%;
+  }
+  .tripInfo {
+    gap: 0.5rem;
+  }
+}

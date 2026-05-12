@@ -1,0 +1,5 @@
+{
+  "url": "https://SUPABASE_PROJECT_URL",
+  "anonKey": "PUBLIC_ANON_KEY",
+  "storageBucket": "uploads"
+}

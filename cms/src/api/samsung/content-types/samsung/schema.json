@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "samsungs",
+  "info": {
+    "singularName": "samsung",
+    "pluralName": "samsungs",
+    "displayName": "Bedrijf"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Naam": {
+      "type": "string"
+    },
+    "Adres": {
+      "type": "string"
+    },
+    "Type": {
+      "type": "string"
+    },
+    "Bedrijf_id": {
+      "type": "uid",
+      "targetField": "Naam"
+    },
+    "contactpersoons": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::contactpersoon.contactpersoon"
+    }
+  }
+}
